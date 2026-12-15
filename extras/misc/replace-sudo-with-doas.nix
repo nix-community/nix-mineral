@@ -47,7 +47,7 @@
         {
           keepEnv = l.mkDefault true;
           persist = l.mkDefault true;
-          users = l.mkDefault [ "wheel" ];
+          groups = l.mkDefault [ "wheel" ];
         }
       ];
     };
