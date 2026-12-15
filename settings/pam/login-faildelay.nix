@@ -36,8 +36,8 @@
 
   config = l.mkIf (l.typeOf cfg == "int") {
     security.pam.services = {
-      system-login.failDelay.delay = l.mkDefault cfg;
-      system-login.failDelay.enable = l.mkDefault true;
+      login.failDelay.delay = l.mkDefault cfg;
+      login.failDelay.enable = l.mkDefault true;
     };
   };
 }
