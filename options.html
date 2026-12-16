@@ -4246,9 +4246,10 @@ NixOS containers when used in conjunction with <code>privateNetwork = true</code
   <div class="option-description"><html><head></head><body><p>Set to false to ignore all ICMPv6 and ICMPv4 echo and timestamp requests
 sent to broadcast/multicast/anycast.</p>
 <p>Makes system slightly harder to enumerate on a network.</p>
-<p>::: .{note}
-Redundant with <a class="option-reference" href="options.html#option-nix-mineral.settings.network.icmp.ignore-all"><code class="nixos-option">nix-mineral.settings.network.icmp.ignore-all</code></a> enabled.
-:::</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Redundant with <a class="option-reference" href="options.html#option-nix-mineral.settings.network.icmp.ignore-all"><code class="nixos-option">nix-mineral.settings.network.icmp.ignore-all</code></a> enabled.</p>
+</div>
 </body></html></div>
   <div class="option-default">Default: <code>false</code></div>
   <div class="option-example">Example: <code>true</code></div>
@@ -4292,12 +4293,13 @@ caused by spammed error responses.</p>
   </h3>
   <div class="option-type">Type: <code>boolean</code></div>
   <div class="option-description"><html><head></head><body><p>Set to false to disable ICMP redirects to prevent some MITM attacks.</p>
-<p>::: .{note}
-See:</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>See:</p>
 <ul>
-<li><a href="https://askubuntu.com/questions/118273/what-are-icmp-redirects-and-should-they-be-blocked">https://askubuntu.com/questions/118273/what-are-icmp-redirects-and-should-they-be-blocked</a>
-:::</li>
+<li><a href="https://askubuntu.com/questions/118273/what-are-icmp-redirects-and-should-they-be-blocked">https://askubuntu.com/questions/118273/what-are-icmp-redirects-and-should-they-be-blocked</a></li>
 </ul>
+</div>
 </body></html></div>
   <div class="option-default">Default: <code>false</code></div>
   <div class="option-example">Example: <code>true</code></div>
@@ -4329,10 +4331,11 @@ Not harmful to leave enabled even if unnecessary.</p>
   </h3>
   <div class="option-type">Type: <code>boolean</code></div>
   <div class="option-description"><html><head></head><body><p>Enable or disable IP forwarding.</p>
-<p>::: .{warning}
-If <code>false</code>, this may cause issues with certain VM networking,
-and must be true if the system is meant to function as a router.
-:::</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If <code>false</code>, this may cause issues with certain VM networking,
+and must be true if the system is meant to function as a router.</p>
+</div>
 </body></html></div>
   <div class="option-default">Default: <code>false</code></div>
   <div class="option-example">Example: <code>true</code></div>
@@ -4350,12 +4353,13 @@ and must be true if the system is meant to function as a router.
 relevant daemons. If you do not use these, nothing will happen.</p>
 <p>If you use alternative daemons or replacements, considering looking at
 upstream documentation or filing a PR to add their configurations here.</p>
-<p>::: .{note}
-GrapheneOS devs seem to believe it is relevant to use IPV6 privacy
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>GrapheneOS devs seem to believe it is relevant to use IPV6 privacy
 extensions alongside MAC randomization, so consider doing both where
 applicable.
-<a href="https://grapheneos.org/features#wifi-privacy">https://grapheneos.org/features#wifi-privacy</a>
-:::</p>
+<a href="https://grapheneos.org/features#wifi-privacy">https://grapheneos.org/features#wifi-privacy</a></p>
+</div>
 </body></html></div>
   <div class="option-default">Default: <code>true</code></div>
   <div class="option-example">Example: <code>false</code></div>
