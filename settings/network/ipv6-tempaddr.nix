@@ -31,7 +31,7 @@
       If you use alternative daemons or replacements, considering looking at
       upstream documentation or filing a PR to add their configurations here.
 
-      ::: .{note}
+      ::: {.note}
       GrapheneOS devs seem to believe it is relevant to use IPV6 privacy
       extensions alongside MAC randomization, so consider doing both where
       applicable.

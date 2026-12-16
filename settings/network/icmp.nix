@@ -29,7 +29,7 @@
 
         Makes system slightly harder to enumerate on a network.
 
-        ::: .{note}
+        ::: {.note}
         Redundant with {option}`nix-mineral.settings.network.icmp.ignore-all` enabled.
         :::
       '' false;
@@ -51,7 +51,7 @@
       redirect = l.mkBoolOption ''
         Set to false to disable ICMP redirects to prevent some MITM attacks.
 
-        ::: .{note}
+        ::: {.note}
         See:
         - https://askubuntu.com/questions/118273/what-are-icmp-redirects-and-should-they-be-blocked
         :::
